@@ -1,0 +1,425 @@
+2025-11-30 20:27:42.352 | INFO     | __main__:create_deep_search_agent_graph:517 - 初始化深度搜索代理图
+2025-11-30 20:27:42.361 | INFO     | __main__:create_deep_search_agent_graph:587 - 深度搜索代理图编译完成
+2025-11-30 20:27:42.362 | INFO     | __main__:<module>:622 - 开始执行深度搜索
+2025-11-30 20:27:42.364 | INFO     | __main__:run:142 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 20:27:52.057 | INFO     | __main__:run:208 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 20:27:52.057 | INFO     | __main__:run:212 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 20:27:54.298 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:27:54.299 | INFO     | __main__:run:237 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 20:27:58.575 | INFO     | __main__:run:257 - 成功生成首次总结
+2025-11-30 20:27:58.576 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 20:27:58.576 | INFO     | __main__:should_continue_reflection:475 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 20:27:58.577 | INFO     | __main__:run:305 - 生成反思查询，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 20:28:00.270 | INFO     | __main__:run:325 - 生成的反思查询: 人工智能在医疗诊断中的具体应用案例和最新研究进展
+2025-11-30 20:28:02.030 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:02.031 | INFO     | __main__:run:354 - 生成反思总结，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 20:28:08.570 | INFO     | __main__:run:375 - 成功生成反思总结
+2025-11-30 20:28:08.570 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 20:28:08.570 | INFO     | __main__:should_continue_reflection:478 - 达到最大反思次数: 1，停止反思
+2025-11-30 20:28:08.570 | INFO     | __main__:increment_paragraph_index:502 - 移动到下一个段落，从 0 到 1
+2025-11-30 20:28:08.570 | INFO     | __main__:should_continue_paragraphs:487 - 段落判断: 当前索引=1, 总段落数=5
+2025-11-30 20:28:08.570 | INFO     | __main__:should_continue_paragraphs:490 - 继续下一个段落，当前: 2，总共: 5
+2025-11-30 20:28:08.571 | INFO     | __main__:run:208 - 生成首次搜索查询，段落: 人工智能在医学影像分析中的应用
+2025-11-30 20:28:08.571 | INFO     | __main__:run:212 - 生成的搜索查询: 人工智能在医学影像分析中的应用 人工智能在医疗诊断中的应用
+2025-11-30 20:28:10.412 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:10.412 | INFO     | __main__:run:237 - 生成首次总结，段落: 人工智能在医学影像分析中的应用，搜索结果数: 3
+2025-11-30 20:28:15.851 | INFO     | __main__:run:257 - 成功生成首次总结
+2025-11-30 20:28:15.851 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 20:28:15.851 | INFO     | __main__:should_continue_reflection:475 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 20:28:15.852 | INFO     | __main__:run:305 - 生成反思查询，段落: 人工智能在医学影像分析中的应用，反思次数: 1
+2025-11-30 20:28:17.762 | INFO     | __main__:run:325 - 生成的反思查询: 人工智能医学影像分析挑战 数据质量 算法可解释性 临床整合解决方案
+2025-11-30 20:28:20.813 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:20.813 | INFO     | __main__:run:354 - 生成反思总结，段落: 人工智能在医学影像分析中的应用，反思次数: 1
+2025-11-30 20:28:28.429 | INFO     | __main__:run:375 - 成功生成反思总结
+2025-11-30 20:28:28.430 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 20:28:28.430 | INFO     | __main__:should_continue_reflection:478 - 达到最大反思次数: 1，停止反思
+2025-11-30 20:28:28.430 | INFO     | __main__:increment_paragraph_index:502 - 移动到下一个段落，从 1 到 2
+2025-11-30 20:28:28.430 | INFO     | __main__:should_continue_paragraphs:487 - 段落判断: 当前索引=2, 总段落数=5
+2025-11-30 20:28:28.430 | INFO     | __main__:should_continue_paragraphs:490 - 继续下一个段落，当前: 3，总共: 5
+2025-11-30 20:28:28.431 | INFO     | __main__:run:208 - 生成首次搜索查询，段落: 人工智能在病理诊断和基因组学中的作用
+2025-11-30 20:28:28.431 | INFO     | __main__:run:212 - 生成的搜索查询: 人工智能在病理诊断和基因组学中的作用 人工智能在医疗诊断中的应用
+2025-11-30 20:28:30.879 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:30.879 | INFO     | __main__:run:237 - 生成首次总结，段落: 人工智能在病理诊断和基因组学中的作用，搜索结果数: 3
+2025-11-30 20:28:36.593 | INFO     | __main__:run:257 - 成功生成首次总结
+2025-11-30 20:28:36.593 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 20:28:36.593 | INFO     | __main__:should_continue_reflection:475 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 20:28:36.594 | INFO     | __main__:run:305 - 生成反思查询，段落: 人工智能在病理诊断和基因组学中的作用，反思次数: 1
+2025-11-30 20:28:38.156 | INFO     | __main__:run:325 - 生成的反思查询: 人工智能在病理诊断和基因组学中的挑战与临床验证案例
+2025-11-30 20:28:40.538 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:40.539 | INFO     | __main__:run:354 - 生成反思总结，段落: 人工智能在病理诊断和基因组学中的作用，反思次数: 1
+2025-11-30 20:28:48.493 | INFO     | __main__:run:375 - 成功生成反思总结
+2025-11-30 20:28:48.493 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 20:28:48.493 | INFO     | __main__:should_continue_reflection:478 - 达到最大反思次数: 1，停止反思
+2025-11-30 20:28:48.494 | INFO     | __main__:increment_paragraph_index:502 - 移动到下一个段落，从 2 到 3
+2025-11-30 20:28:48.494 | INFO     | __main__:should_continue_paragraphs:487 - 段落判断: 当前索引=3, 总段落数=5
+2025-11-30 20:28:48.494 | INFO     | __main__:should_continue_paragraphs:490 - 继续下一个段落，当前: 4，总共: 5
+2025-11-30 20:28:48.494 | INFO     | __main__:run:208 - 生成首次搜索查询，段落: 人工智能诊断系统的挑战与局限性
+2025-11-30 20:28:48.495 | INFO     | __main__:run:212 - 生成的搜索查询: 人工智能诊断系统的挑战与局限性 人工智能在医疗诊断中的应用
+2025-11-30 20:28:50.501 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:28:50.502 | INFO     | __main__:run:237 - 生成首次总结，段落: 人工智能诊断系统的挑战与局限性，搜索结果数: 3
+2025-11-30 20:28:55.937 | INFO     | __main__:run:257 - 成功生成首次总结
+2025-11-30 20:28:55.937 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 20:28:55.937 | INFO     | __main__:should_continue_reflection:475 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 20:28:55.938 | INFO     | __main__:run:305 - 生成反思查询，段落: 人工智能诊断系统的挑战与局限性，反思次数: 1
+2025-11-30 20:28:57.811 | INFO     | __main__:run:325 - 生成的反思查询: "人工智能诊断系统多模态数据整合挑战 可靠性验证 数据隐私保护措施"
+2025-11-30 20:29:00.436 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:29:00.436 | INFO     | __main__:run:354 - 生成反思总结，段落: 人工智能诊断系统的挑战与局限性，反思次数: 1
+2025-11-30 20:29:07.556 | INFO     | __main__:run:375 - 成功生成反思总结
+2025-11-30 20:29:07.556 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 20:29:07.556 | INFO     | __main__:should_continue_reflection:478 - 达到最大反思次数: 1，停止反思
+2025-11-30 20:29:07.556 | INFO     | __main__:increment_paragraph_index:502 - 移动到下一个段落，从 3 到 4
+2025-11-30 20:29:07.556 | INFO     | __main__:should_continue_paragraphs:487 - 段落判断: 当前索引=4, 总段落数=5
+2025-11-30 20:29:07.557 | INFO     | __main__:should_continue_paragraphs:490 - 继续下一个段落，当前: 5，总共: 5
+2025-11-30 20:29:07.557 | INFO     | __main__:run:208 - 生成首次搜索查询，段落: 未来趋势与伦理考量
+2025-11-30 20:29:07.557 | INFO     | __main__:run:212 - 生成的搜索查询: 未来趋势与伦理考量 人工智能在医疗诊断中的应用
+2025-11-30 20:29:09.111 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:29:09.111 | INFO     | __main__:run:237 - 生成首次总结，段落: 未来趋势与伦理考量，搜索结果数: 3
+2025-11-30 20:29:13.742 | INFO     | __main__:run:257 - 成功生成首次总结
+2025-11-30 20:29:13.743 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 20:29:13.743 | INFO     | __main__:should_continue_reflection:475 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 20:29:13.744 | INFO     | __main__:run:305 - 生成反思查询，段落: 未来趋势与伦理考量，反思次数: 1
+2025-11-30 20:29:15.711 | INFO     | __main__:run:325 - 生成的反思查询: 人工智能在医疗领域的伦理问题 数据隐私 算法公平性 技术透明度 最新研究
+2025-11-30 20:29:18.136 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 20:29:18.136 | INFO     | __main__:run:354 - 生成反思总结，段落: 未来趋势与伦理考量，反思次数: 1
+2025-11-30 20:29:23.585 | INFO     | __main__:run:375 - 成功生成反思总结
+2025-11-30 20:29:23.586 | INFO     | __main__:should_continue_reflection:472 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 20:29:23.586 | INFO     | __main__:should_continue_reflection:478 - 达到最大反思次数: 1，停止反思
+2025-11-30 20:29:23.586 | INFO     | __main__:increment_paragraph_index:502 - 移动到下一个段落，从 4 到 5
+2025-11-30 20:29:23.586 | INFO     | __main__:should_continue_paragraphs:487 - 段落判断: 当前索引=5, 总段落数=5
+2025-11-30 20:29:23.586 | INFO     | __main__:should_continue_paragraphs:493 - 所有段落处理完成
+2025-11-30 20:29:23.587 | INFO     | __main__:run:416 - 格式化最终报告，共 5 个段落
+2025-11-30 20:29:23.587 | INFO     | __main__:run:451 - 成功生成最终报告
+2025-11-30 21:23:23.359 | INFO     | __main__:create_deep_search_agent_graph:512 - 初始化深度搜索代理图
+2025-11-30 21:23:23.365 | INFO     | __main__:create_deep_search_agent_graph:582 - 深度搜索代理图编译完成
+2025-11-30 21:23:23.365 | INFO     | __main__:<module>:605 - 开始执行深度搜索
+2025-11-30 21:23:23.367 | INFO     | __main__:run:143 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:23:34.000 | ERROR    | __main__:<module>:623 - 执行错误: 1 validation error for AgentState
+query
+  Field required [type=missing, input_value={'report_title': "关于'...nt_reflection_count': 0}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2025-11-30 21:25:22.110 | INFO     | __main__:create_deep_search_agent_graph:514 - 初始化深度搜索代理图
+2025-11-30 21:25:22.115 | INFO     | __main__:create_deep_search_agent_graph:584 - 深度搜索代理图编译完成
+2025-11-30 21:25:22.115 | INFO     | __main__:<module>:607 - 开始执行深度搜索
+2025-11-30 21:25:22.117 | INFO     | __main__:run:143 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:25:31.793 | ERROR    | __main__:<module>:625 - 执行错误: 1 validation error for AgentState
+query
+  Field required [type=missing, input_value={'report_title': "关于'...nt_reflection_count': 0}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2025-11-30 21:28:57.791 | INFO     | __main__:create_deep_search_agent_graph:514 - 初始化深度搜索代理图
+2025-11-30 21:28:57.796 | INFO     | __main__:create_deep_search_agent_graph:584 - 深度搜索代理图编译完成
+2025-11-30 21:28:57.797 | INFO     | __main__:<module>:607 - 开始执行深度搜索
+2025-11-30 21:28:57.798 | INFO     | __main__:run:143 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:29:08.196 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 21:29:08.197 | INFO     | __main__:run:214 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 21:29:09.931 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:09.934 | INFO     | __main__:run:239 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 21:29:14.500 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:29:14.504 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:29:14.504 | INFO     | __main__:should_continue_reflection:472 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:29:14.505 | INFO     | __main__:run:306 - 生成反思查询，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:29:15.804 | INFO     | __main__:run:326 - 生成的反思查询: 人工智能在医疗诊断中的挑战与应对措施
+2025-11-30 21:29:17.525 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:17.526 | INFO     | __main__:run:355 - 生成反思总结，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:29:23.424 | INFO     | __main__:run:376 - 成功生成反思总结
+2025-11-30 21:29:23.424 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:29:23.424 | INFO     | __main__:should_continue_reflection:475 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:29:23.424 | INFO     | __main__:increment_paragraph_index:499 - 移动到下一个段落，从 0 到 1
+2025-11-30 21:29:23.425 | INFO     | __main__:should_continue_paragraphs:484 - 段落判断: 当前索引=1, 总段落数=5
+2025-11-30 21:29:23.425 | INFO     | __main__:should_continue_paragraphs:487 - 继续下一个段落，当前: 2，总共: 5
+2025-11-30 21:29:23.425 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 医学影像分析中的AI技术
+2025-11-30 21:29:23.425 | INFO     | __main__:run:214 - 生成的搜索查询: 医学影像分析中的AI技术 人工智能在医疗诊断中的应用
+2025-11-30 21:29:27.061 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:27.061 | INFO     | __main__:run:239 - 生成首次总结，段落: 医学影像分析中的AI技术，搜索结果数: 3
+2025-11-30 21:29:32.620 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:29:32.621 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:29:32.621 | INFO     | __main__:should_continue_reflection:472 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:29:32.621 | INFO     | __main__:run:306 - 生成反思查询，段落: 医学影像分析中的AI技术，反思次数: 1
+2025-11-30 21:29:34.036 | INFO     | __main__:run:326 - 生成的反思查询: 医学影像AI技术临床应用挑战与优化方案研究
+2025-11-30 21:29:36.549 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:36.550 | INFO     | __main__:run:355 - 生成反思总结，段落: 医学影像分析中的AI技术，反思次数: 1
+2025-11-30 21:29:43.493 | INFO     | __main__:run:376 - 成功生成反思总结
+2025-11-30 21:29:43.493 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:29:43.493 | INFO     | __main__:should_continue_reflection:475 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:29:43.493 | INFO     | __main__:increment_paragraph_index:499 - 移动到下一个段落，从 1 到 2
+2025-11-30 21:29:43.493 | INFO     | __main__:should_continue_paragraphs:484 - 段落判断: 当前索引=2, 总段落数=5
+2025-11-30 21:29:43.493 | INFO     | __main__:should_continue_paragraphs:487 - 继续下一个段落，当前: 3，总共: 5
+2025-11-30 21:29:43.493 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: AI在疾病预测和早期诊断中的作用
+2025-11-30 21:29:43.493 | INFO     | __main__:run:214 - 生成的搜索查询: AI在疾病预测和早期诊断中的作用 人工智能在医疗诊断中的应用
+2025-11-30 21:29:45.137 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:45.137 | INFO     | __main__:run:239 - 生成首次总结，段落: AI在疾病预测和早期诊断中的作用，搜索结果数: 3
+2025-11-30 21:29:50.472 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:29:50.473 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:29:50.473 | INFO     | __main__:should_continue_reflection:472 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:29:50.473 | INFO     | __main__:run:306 - 生成反思查询，段落: AI在疾病预测和早期诊断中的作用，反思次数: 1
+2025-11-30 21:29:51.981 | INFO     | __main__:run:326 - 生成的反思查询: AI医疗诊断面临的挑战及应对措施
+2025-11-30 21:29:54.257 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:29:54.257 | INFO     | __main__:run:355 - 生成反思总结，段落: AI在疾病预测和早期诊断中的作用，反思次数: 1
+2025-11-30 21:30:01.562 | INFO     | __main__:run:376 - 成功生成反思总结
+2025-11-30 21:30:01.562 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:30:01.562 | INFO     | __main__:should_continue_reflection:475 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:30:01.562 | INFO     | __main__:increment_paragraph_index:499 - 移动到下一个段落，从 2 到 3
+2025-11-30 21:30:01.563 | INFO     | __main__:should_continue_paragraphs:484 - 段落判断: 当前索引=3, 总段落数=5
+2025-11-30 21:30:01.563 | INFO     | __main__:should_continue_paragraphs:487 - 继续下一个段落，当前: 4，总共: 5
+2025-11-30 21:30:01.563 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 挑战与伦理问题
+2025-11-30 21:30:01.563 | INFO     | __main__:run:214 - 生成的搜索查询: 挑战与伦理问题 人工智能在医疗诊断中的应用
+2025-11-30 21:30:04.500 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:30:04.500 | INFO     | __main__:run:239 - 生成首次总结，段落: 挑战与伦理问题，搜索结果数: 3
+2025-11-30 21:30:07.577 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:30:07.577 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:30:07.577 | INFO     | __main__:should_continue_reflection:472 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:30:07.578 | INFO     | __main__:run:306 - 生成反思查询，段落: 挑战与伦理问题，反思次数: 1
+2025-11-30 21:30:09.606 | INFO     | __main__:run:326 - 生成的反思查询: 医疗数据隐私保护技术 人工智能医疗伦理法规 患者数据安全措施
+2025-11-30 21:30:12.133 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:30:12.134 | INFO     | __main__:run:355 - 生成反思总结，段落: 挑战与伦理问题，反思次数: 1
+2025-11-30 21:30:16.333 | INFO     | __main__:run:376 - 成功生成反思总结
+2025-11-30 21:30:16.333 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:30:16.333 | INFO     | __main__:should_continue_reflection:475 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:30:16.334 | INFO     | __main__:increment_paragraph_index:499 - 移动到下一个段落，从 3 到 4
+2025-11-30 21:30:16.334 | INFO     | __main__:should_continue_paragraphs:484 - 段落判断: 当前索引=4, 总段落数=5
+2025-11-30 21:30:16.334 | INFO     | __main__:should_continue_paragraphs:487 - 继续下一个段落，当前: 5，总共: 5
+2025-11-30 21:30:16.335 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 未来发展趋势与前景
+2025-11-30 21:30:16.335 | INFO     | __main__:run:214 - 生成的搜索查询: 未来发展趋势与前景 人工智能在医疗诊断中的应用
+2025-11-30 21:30:17.903 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:30:17.903 | INFO     | __main__:run:239 - 生成首次总结，段落: 未来发展趋势与前景，搜索结果数: 3
+2025-11-30 21:30:23.796 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:30:23.796 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:30:23.796 | INFO     | __main__:should_continue_reflection:472 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:30:23.797 | INFO     | __main__:run:306 - 生成反思查询，段落: 未来发展趋势与前景，反思次数: 1
+2025-11-30 21:30:25.713 | INFO     | __main__:run:326 - 生成的反思查询: "人工智能在医疗诊断中的最新研究进展 2023-2024"
+2025-11-30 21:30:28.087 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 2 个结果
+2025-11-30 21:30:28.087 | INFO     | __main__:run:355 - 生成反思总结，段落: 未来发展趋势与前景，反思次数: 1
+2025-11-30 21:30:36.569 | INFO     | __main__:run:376 - 成功生成反思总结
+2025-11-30 21:30:36.569 | INFO     | __main__:should_continue_reflection:469 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:30:36.570 | INFO     | __main__:should_continue_reflection:475 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:30:36.570 | INFO     | __main__:increment_paragraph_index:499 - 移动到下一个段落，从 4 到 5
+2025-11-30 21:30:36.570 | INFO     | __main__:should_continue_paragraphs:484 - 段落判断: 当前索引=5, 总段落数=5
+2025-11-30 21:30:36.570 | INFO     | __main__:should_continue_paragraphs:490 - 所有段落处理完成
+2025-11-30 21:30:36.570 | INFO     | __main__:run:414 - 格式化最终报告，共 5 个段落
+2025-11-30 21:30:36.570 | INFO     | __main__:run:449 - 成功生成最终报告
+2025-11-30 21:32:56.179 | INFO     | __main__:create_deep_search_agent_graph:520 - 初始化深度搜索代理图
+2025-11-30 21:32:56.185 | INFO     | __main__:create_deep_search_agent_graph:590 - 深度搜索代理图编译完成
+2025-11-30 21:32:56.186 | INFO     | __main__:<module>:613 - 开始执行深度搜索
+2025-11-30 21:32:56.187 | INFO     | __main__:run:143 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:33:05.955 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 21:33:05.955 | INFO     | __main__:run:214 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 21:33:07.351 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:33:07.352 | INFO     | __main__:run:239 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 21:33:13.282 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:33:13.283 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:33:13.283 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:33:13.283 | INFO     | __main__:run:309 - 生成反思查询，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:33:15.037 | INFO     | __main__:run:329 - 生成的反思查询: 人工智能在医疗诊断中的伦理问题、数据隐私保护措施、技术可靠性验证方法
+2025-11-30 21:33:17.363 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:33:17.364 | INFO     | __main__:run:358 - 生成反思总结，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:33:25.958 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:33:25.959 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:33:25.959 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:33:25.959 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 0 到 1
+2025-11-30 21:33:25.959 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=1, 总段落数=5
+2025-11-30 21:33:25.959 | INFO     | __main__:should_continue_paragraphs:493 - 继续下一个段落，当前: 2，总共: 5
+2025-11-30 21:33:25.960 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 人工智能在医学影像分析中的应用
+2025-11-30 21:33:25.960 | INFO     | __main__:run:214 - 生成的搜索查询: 人工智能在医学影像分析中的应用 人工智能在医疗诊断中的应用
+2025-11-30 21:33:27.689 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:33:27.689 | INFO     | __main__:run:239 - 生成首次总结，段落: 人工智能在医学影像分析中的应用，搜索结果数: 3
+2025-11-30 21:44:54.018 | INFO     | __main__:create_deep_search_agent_graph:518 - 初始化深度搜索代理图
+2025-11-30 21:44:54.023 | INFO     | __main__:create_deep_search_agent_graph:588 - 深度搜索代理图编译完成
+2025-11-30 21:44:54.023 | INFO     | __main__:<module>:611 - 开始执行深度搜索
+2025-11-30 21:44:54.024 | INFO     | __main__:run:142 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:45:01.976 | INFO     | __main__:run:209 - 生成首次搜索查询，段落: 人工智能在医学影像诊断中的应用
+2025-11-30 21:45:01.976 | INFO     | __main__:run:213 - 生成的搜索查询: 人工智能在医学影像诊断中的应用 人工智能在医疗诊断中的应用
+2025-11-30 21:45:04.216 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:45:04.217 | INFO     | __main__:run:238 - 生成首次总结，段落: 人工智能在医学影像诊断中的应用，搜索结果数: 3
+2025-11-30 21:45:09.329 | INFO     | __main__:run:258 - 成功生成首次总结
+2025-11-30 21:45:09.369 | ERROR    | __main__:<module>:629 - 执行错误: 'AgentState' object has no attribute 'current_reflection_count'
+2025-11-30 21:46:18.889 | INFO     | __main__:create_deep_search_agent_graph:517 - 初始化深度搜索代理图
+2025-11-30 21:46:18.895 | INFO     | __main__:create_deep_search_agent_graph:587 - 深度搜索代理图编译完成
+2025-11-30 21:46:18.895 | INFO     | __main__:<module>:610 - 开始执行深度搜索
+2025-11-30 21:46:18.896 | INFO     | __main__:run:142 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:46:28.094 | INFO     | __main__:run:209 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 21:46:28.094 | INFO     | __main__:run:213 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 21:46:29.015 | INFO     | __main__:tavily_search:129 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:46:29.015 | INFO     | __main__:run:238 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 21:46:34.426 | INFO     | __main__:run:258 - 成功生成首次总结
+2025-11-30 21:46:34.430 | ERROR    | __main__:<module>:628 - 执行错误: 'AgentState' object has no attribute 'current_reflection_count'
+2025-11-30 21:48:25.175 | INFO     | __main__:create_deep_search_agent_graph:520 - 初始化深度搜索代理图
+2025-11-30 21:48:25.181 | INFO     | __main__:create_deep_search_agent_graph:590 - 深度搜索代理图编译完成
+2025-11-30 21:48:25.181 | INFO     | __main__:<module>:613 - 开始执行深度搜索
+2025-11-30 21:48:25.182 | INFO     | __main__:run:143 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 21:48:35.371 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 21:48:35.371 | INFO     | __main__:run:214 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 21:48:36.366 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:48:36.367 | INFO     | __main__:run:239 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 21:48:41.375 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:48:41.375 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:48:41.375 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:48:41.376 | INFO     | __main__:run:309 - 生成反思查询，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:48:43.255 | INFO     | __main__:run:329 - 生成的反思查询: 人工智能在医疗诊断中的数据隐私保护措施 模型可靠性验证方法 伦理问题具体案例
+2025-11-30 21:48:46.392 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:48:46.392 | INFO     | __main__:run:358 - 生成反思总结，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 21:48:54.212 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:48:54.212 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:48:54.212 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:48:54.213 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 0 到 1
+2025-11-30 21:48:54.214 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=1, 总段落数=5
+2025-11-30 21:48:54.214 | INFO     | __main__:should_continue_paragraphs:493 - 继续下一个段落，当前: 2，总共: 5
+2025-11-30 21:48:54.215 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 医学影像分析中的应用
+2025-11-30 21:48:54.215 | INFO     | __main__:run:214 - 生成的搜索查询: 医学影像分析中的应用 人工智能在医疗诊断中的应用
+2025-11-30 21:48:55.799 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:48:55.800 | INFO     | __main__:run:239 - 生成首次总结，段落: 医学影像分析中的应用，搜索结果数: 3
+2025-11-30 21:48:59.560 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:48:59.560 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:48:59.562 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:48:59.562 | INFO     | __main__:run:309 - 生成反思查询，段落: 医学影像分析中的应用，反思次数: 1
+2025-11-30 21:49:00.751 | INFO     | __main__:run:329 - 生成的反思查询: 医学影像分析AI面临的挑战及未来研究方向
+2025-11-30 21:49:02.853 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:02.853 | INFO     | __main__:run:358 - 生成反思总结，段落: 医学影像分析中的应用，反思次数: 1
+2025-11-30 21:49:08.143 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:49:08.144 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:49:08.144 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:49:08.144 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 1 到 2
+2025-11-30 21:49:08.144 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=2, 总段落数=5
+2025-11-30 21:49:08.144 | INFO     | __main__:should_continue_paragraphs:493 - 继续下一个段落，当前: 3，总共: 5
+2025-11-30 21:49:08.145 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 疾病预测与早期诊断
+2025-11-30 21:49:08.145 | INFO     | __main__:run:214 - 生成的搜索查询: 疾病预测与早期诊断 人工智能在医疗诊断中的应用
+2025-11-30 21:49:09.715 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:09.716 | INFO     | __main__:run:239 - 生成首次总结，段落: 疾病预测与早期诊断，搜索结果数: 3
+2025-11-30 21:49:14.452 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:49:14.452 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:49:14.452 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:49:14.453 | INFO     | __main__:run:309 - 生成反思查询，段落: 疾病预测与早期诊断，反思次数: 1
+2025-11-30 21:49:16.988 | INFO     | __main__:run:329 - 生成的反思查询: AI在疾病预测与早期诊断中的具体应用案例与临床效果评估
+2025-11-30 21:49:19.738 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:19.739 | INFO     | __main__:run:358 - 生成反思总结，段落: 疾病预测与早期诊断，反思次数: 1
+2025-11-30 21:49:26.232 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:49:26.232 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:49:26.232 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:49:26.232 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 2 到 3
+2025-11-30 21:49:26.234 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=3, 总段落数=5
+2025-11-30 21:49:26.234 | INFO     | __main__:should_continue_paragraphs:493 - 继续下一个段落，当前: 4，总共: 5
+2025-11-30 21:49:26.234 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 临床决策支持系统
+2025-11-30 21:49:26.234 | INFO     | __main__:run:214 - 生成的搜索查询: 临床决策支持系统 人工智能在医疗诊断中的应用
+2025-11-30 21:49:28.281 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:28.281 | INFO     | __main__:run:239 - 生成首次总结，段落: 临床决策支持系统，搜索结果数: 3
+2025-11-30 21:49:34.252 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:49:34.253 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:49:34.253 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:49:34.253 | INFO     | __main__:run:309 - 生成反思查询，段落: 临床决策支持系统，反思次数: 1
+2025-11-30 21:49:35.922 | INFO     | __main__:run:329 - 生成的反思查询: 临床决策支持系统（CDSS）在临床诊断中的具体应用案例与效果评估
+2025-11-30 21:49:38.110 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:38.111 | INFO     | __main__:run:358 - 生成反思总结，段落: 临床决策支持系统，反思次数: 1
+2025-11-30 21:49:45.627 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:49:45.627 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:49:45.627 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:49:45.627 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 3 到 4
+2025-11-30 21:49:45.627 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=4, 总段落数=5
+2025-11-30 21:49:45.629 | INFO     | __main__:should_continue_paragraphs:493 - 继续下一个段落，当前: 5，总共: 5
+2025-11-30 21:49:45.629 | INFO     | __main__:run:210 - 生成首次搜索查询，段落: 挑战与未来展望
+2025-11-30 21:49:45.629 | INFO     | __main__:run:214 - 生成的搜索查询: 挑战与未来展望 人工智能在医疗诊断中的应用
+2025-11-30 21:49:47.658 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:47.659 | INFO     | __main__:run:239 - 生成首次总结，段落: 挑战与未来展望，搜索结果数: 3
+2025-11-30 21:49:51.525 | INFO     | __main__:run:259 - 成功生成首次总结
+2025-11-30 21:49:51.525 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 21:49:51.525 | INFO     | __main__:should_continue_reflection:478 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 21:49:51.526 | INFO     | __main__:run:309 - 生成反思查询，段落: 挑战与未来展望，反思次数: 1
+2025-11-30 21:49:52.902 | INFO     | __main__:run:329 - 生成的反思查询: 人工智能医疗诊断数据隐私保护措施 临床整合挑战 技术可靠性评估
+2025-11-30 21:49:54.423 | INFO     | __main__:tavily_search:130 - Tavily搜索完成，找到 3 个结果
+2025-11-30 21:49:54.424 | INFO     | __main__:run:358 - 生成反思总结，段落: 挑战与未来展望，反思次数: 1
+2025-11-30 21:49:59.172 | INFO     | __main__:run:379 - 成功生成反思总结
+2025-11-30 21:49:59.172 | INFO     | __main__:should_continue_reflection:475 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 21:49:59.172 | INFO     | __main__:should_continue_reflection:481 - 达到最大反思次数: 1，停止反思
+2025-11-30 21:49:59.173 | INFO     | __main__:increment_paragraph_index:505 - 移动到下一个段落，从 4 到 5
+2025-11-30 21:49:59.173 | INFO     | __main__:should_continue_paragraphs:490 - 段落判断: 当前索引=5, 总段落数=5
+2025-11-30 21:49:59.173 | INFO     | __main__:should_continue_paragraphs:496 - 所有段落处理完成
+2025-11-30 21:49:59.173 | INFO     | __main__:run:420 - 格式化最终报告，共 5 个段落
+2025-11-30 21:49:59.173 | INFO     | __main__:run:455 - 成功生成最终报告
+2025-11-30 22:24:45.241 | INFO     | __main__:create_deep_search_agent_graph:24 - 初始化深度搜索代理图
+2025-11-30 22:24:45.249 | INFO     | __main__:create_deep_search_agent_graph:94 - 深度搜索代理图编译完成
+2025-11-30 22:24:45.249 | INFO     | __main__:<module>:117 - 开始执行深度搜索
+2025-11-30 22:24:45.251 | INFO     | nodes.structure_node:run:15 - 生成报告结构，查询: 人工智能在医疗诊断中的应用
+2025-11-30 22:24:55.124 | INFO     | nodes.search_nodes:run:21 - 生成首次搜索查询，段落: 人工智能在医疗诊断中的概述
+2025-11-30 22:24:55.124 | INFO     | nodes.search_nodes:run:25 - 生成的搜索查询: 人工智能在医疗诊断中的概述 人工智能在医疗诊断中的应用
+2025-11-30 22:24:55.979 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:24:55.979 | INFO     | nodes.summary_nodes:run:22 - 生成首次总结，段落: 人工智能在医疗诊断中的概述，搜索结果数: 3
+2025-11-30 22:25:01.182 | INFO     | nodes.summary_nodes:run:42 - 成功生成首次总结
+2025-11-30 22:25:01.182 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 22:25:01.182 | INFO     | nodes.conditional_functions:should_continue_reflection:22 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 22:25:01.183 | INFO     | nodes.search_nodes:run:53 - 生成反思查询，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 22:25:02.822 | INFO     | nodes.search_nodes:run:73 - 生成的反思查询: 人工智能在医疗诊断中的数据隐私保护措施 技术可靠性验证方法 伦理问题解决方案
+2025-11-30 22:25:04.370 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:04.371 | INFO     | nodes.summary_nodes:run:93 - 生成反思总结，段落: 人工智能在医疗诊断中的概述，反思次数: 1
+2025-11-30 22:25:12.981 | INFO     | nodes.summary_nodes:run:114 - 成功生成反思总结
+2025-11-30 22:25:12.981 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 22:25:12.981 | INFO     | nodes.conditional_functions:should_continue_reflection:25 - 达到最大反思次数: 1，停止反思
+2025-11-30 22:25:12.982 | INFO     | nodes.conditional_functions:increment_paragraph_index:49 - 移动到下一个段落，从 0 到 1
+2025-11-30 22:25:12.982 | INFO     | nodes.conditional_functions:should_continue_paragraphs:34 - 段落判断: 当前索引=1, 总段落数=5
+2025-11-30 22:25:12.982 | INFO     | nodes.conditional_functions:should_continue_paragraphs:37 - 继续下一个段落，当前: 2，总共: 5
+2025-11-30 22:25:12.982 | INFO     | nodes.search_nodes:run:21 - 生成首次搜索查询，段落: 医学影像分析中的应用
+2025-11-30 22:25:12.982 | INFO     | nodes.search_nodes:run:25 - 生成的搜索查询: 医学影像分析中的应用 人工智能在医疗诊断中的应用
+2025-11-30 22:25:13.770 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:13.771 | INFO     | nodes.summary_nodes:run:22 - 生成首次总结，段落: 医学影像分析中的应用，搜索结果数: 3
+2025-11-30 22:25:17.074 | INFO     | nodes.summary_nodes:run:42 - 成功生成首次总结
+2025-11-30 22:25:17.074 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 22:25:17.074 | INFO     | nodes.conditional_functions:should_continue_reflection:22 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 22:25:17.075 | INFO     | nodes.search_nodes:run:53 - 生成反思查询，段落: 医学影像分析中的应用，反思次数: 1
+2025-11-30 22:25:18.386 | INFO     | nodes.search_nodes:run:73 - 生成的反思查询: 医学影像分析AI面临的挑战与未来研究方向
+2025-11-30 22:25:20.899 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:20.899 | INFO     | nodes.summary_nodes:run:93 - 生成反思总结，段落: 医学影像分析中的应用，反思次数: 1
+2025-11-30 22:25:25.568 | INFO     | nodes.summary_nodes:run:114 - 成功生成反思总结
+2025-11-30 22:25:25.569 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 22:25:25.569 | INFO     | nodes.conditional_functions:should_continue_reflection:25 - 达到最大反思次数: 1，停止反思
+2025-11-30 22:25:25.569 | INFO     | nodes.conditional_functions:increment_paragraph_index:49 - 移动到下一个段落，从 1 到 2
+2025-11-30 22:25:25.569 | INFO     | nodes.conditional_functions:should_continue_paragraphs:34 - 段落判断: 当前索引=2, 总段落数=5
+2025-11-30 22:25:25.570 | INFO     | nodes.conditional_functions:should_continue_paragraphs:37 - 继续下一个段落，当前: 3，总共: 5
+2025-11-30 22:25:25.570 | INFO     | nodes.search_nodes:run:21 - 生成首次搜索查询，段落: 疾病预测与早期诊断
+2025-11-30 22:25:25.570 | INFO     | nodes.search_nodes:run:25 - 生成的搜索查询: 疾病预测与早期诊断 人工智能在医疗诊断中的应用
+2025-11-30 22:25:26.614 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:26.614 | INFO     | nodes.summary_nodes:run:22 - 生成首次总结，段落: 疾病预测与早期诊断，搜索结果数: 3
+2025-11-30 22:25:31.791 | INFO     | nodes.summary_nodes:run:42 - 成功生成首次总结
+2025-11-30 22:25:31.792 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 22:25:31.792 | INFO     | nodes.conditional_functions:should_continue_reflection:22 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 22:25:31.793 | INFO     | nodes.search_nodes:run:53 - 生成反思查询，段落: 疾病预测与早期诊断，反思次数: 1
+2025-11-30 22:25:33.139 | INFO     | nodes.search_nodes:run:73 - 生成的反思查询: 人工智能在疾病预测与早期诊断中的具体应用案例和最新研究进展
+2025-11-30 22:25:35.909 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:35.909 | INFO     | nodes.summary_nodes:run:93 - 生成反思总结，段落: 疾病预测与早期诊断，反思次数: 1
+2025-11-30 22:25:41.184 | INFO     | nodes.summary_nodes:run:114 - 成功生成反思总结
+2025-11-30 22:25:41.185 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 22:25:41.185 | INFO     | nodes.conditional_functions:should_continue_reflection:25 - 达到最大反思次数: 1，停止反思
+2025-11-30 22:25:41.185 | INFO     | nodes.conditional_functions:increment_paragraph_index:49 - 移动到下一个段落，从 2 到 3
+2025-11-30 22:25:41.185 | INFO     | nodes.conditional_functions:should_continue_paragraphs:34 - 段落判断: 当前索引=3, 总段落数=5
+2025-11-30 22:25:41.185 | INFO     | nodes.conditional_functions:should_continue_paragraphs:37 - 继续下一个段落，当前: 4，总共: 5
+2025-11-30 22:25:41.186 | INFO     | nodes.search_nodes:run:21 - 生成首次搜索查询，段落: 临床决策支持系统
+2025-11-30 22:25:41.186 | INFO     | nodes.search_nodes:run:25 - 生成的搜索查询: 临床决策支持系统 人工智能在医疗诊断中的应用
+2025-11-30 22:25:42.506 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:42.506 | INFO     | nodes.summary_nodes:run:22 - 生成首次总结，段落: 临床决策支持系统，搜索结果数: 3
+2025-11-30 22:25:48.718 | INFO     | nodes.summary_nodes:run:42 - 成功生成首次总结
+2025-11-30 22:25:48.718 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 22:25:48.718 | INFO     | nodes.conditional_functions:should_continue_reflection:22 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 22:25:48.719 | INFO     | nodes.search_nodes:run:53 - 生成反思查询，段落: 临床决策支持系统，反思次数: 1
+2025-11-30 22:25:50.254 | INFO     | nodes.search_nodes:run:73 - 生成的反思查询: 临床决策支持系统（CDSS）在临床实践中的具体应用案例和效果评估
+2025-11-30 22:25:51.646 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:25:51.646 | INFO     | nodes.summary_nodes:run:93 - 生成反思总结，段落: 临床决策支持系统，反思次数: 1
+2025-11-30 22:25:59.393 | INFO     | nodes.summary_nodes:run:114 - 成功生成反思总结
+2025-11-30 22:25:59.394 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 22:25:59.394 | INFO     | nodes.conditional_functions:should_continue_reflection:25 - 达到最大反思次数: 1，停止反思
+2025-11-30 22:25:59.394 | INFO     | nodes.conditional_functions:increment_paragraph_index:49 - 移动到下一个段落，从 3 到 4
+2025-11-30 22:25:59.394 | INFO     | nodes.conditional_functions:should_continue_paragraphs:34 - 段落判断: 当前索引=4, 总段落数=5
+2025-11-30 22:25:59.394 | INFO     | nodes.conditional_functions:should_continue_paragraphs:37 - 继续下一个段落，当前: 5，总共: 5
+2025-11-30 22:25:59.394 | INFO     | nodes.search_nodes:run:21 - 生成首次搜索查询，段落: 挑战与未来展望
+2025-11-30 22:25:59.394 | INFO     | nodes.search_nodes:run:25 - 生成的搜索查询: 挑战与未来展望 人工智能在医疗诊断中的应用
+2025-11-30 22:26:00.434 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:26:00.435 | INFO     | nodes.summary_nodes:run:22 - 生成首次总结，段落: 挑战与未来展望，搜索结果数: 3
+2025-11-30 22:26:03.853 | INFO     | nodes.summary_nodes:run:42 - 成功生成首次总结
+2025-11-30 22:26:03.853 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=0, 最大次数=1
+2025-11-30 22:26:03.854 | INFO     | nodes.conditional_functions:should_continue_reflection:22 - 继续反思，当前次数: 0，最大次数: 1
+2025-11-30 22:26:03.854 | INFO     | nodes.search_nodes:run:53 - 生成反思查询，段落: 挑战与未来展望，反思次数: 1
+2025-11-30 22:26:05.420 | INFO     | nodes.search_nodes:run:73 - 生成的反思查询: 人工智能医疗诊断面临的挑战具体案例及解决方案
+2025-11-30 22:26:08.138 | INFO     | tools.search_tools:tavily_search:36 - Tavily搜索完成，找到 3 个结果
+2025-11-30 22:26:08.139 | INFO     | nodes.summary_nodes:run:93 - 生成反思总结，段落: 挑战与未来展望，反思次数: 1
+2025-11-30 22:26:13.126 | INFO     | nodes.summary_nodes:run:114 - 成功生成反思总结
+2025-11-30 22:26:13.126 | INFO     | nodes.conditional_functions:should_continue_reflection:19 - 反思判断: 当前次数=1, 最大次数=1
+2025-11-30 22:26:13.126 | INFO     | nodes.conditional_functions:should_continue_reflection:25 - 达到最大反思次数: 1，停止反思
+2025-11-30 22:26:13.126 | INFO     | nodes.conditional_functions:increment_paragraph_index:49 - 移动到下一个段落，从 4 到 5
+2025-11-30 22:26:13.127 | INFO     | nodes.conditional_functions:should_continue_paragraphs:34 - 段落判断: 当前索引=5, 总段落数=5
+2025-11-30 22:26:13.127 | INFO     | nodes.conditional_functions:should_continue_paragraphs:40 - 所有段落处理完成
+2025-11-30 22:26:13.127 | INFO     | nodes.formatting_node:run:14 - 格式化最终报告，共 5 个段落
+2025-11-30 22:26:13.127 | INFO     | nodes.formatting_node:run:49 - 成功生成最终报告
